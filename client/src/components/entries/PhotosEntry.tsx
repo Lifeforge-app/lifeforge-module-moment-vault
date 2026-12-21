@@ -88,28 +88,30 @@ function PhotosEntry({
                   // @ts-expect-error - Some issue with the types
                   renderPhoto={({ imageProps }) => (
                     <ZoomableImage
-                      alt=""
-                      fallback={null}
-                      fit="cover"
                       height="100%"
                       r="md"
-                      src={imageProps.src}
                       style={imageProps.style}
                       width="100%"
-                      zoomMargin={64}
+                      imageProps={{
+                        alt: '',
+                        fallbackIcon: null,
+                        fit: 'cover',
+                        src: imageProps.src
+                      }}
                     />
                   )}
                   spacing={8}
                 />
               ) : (
                 <ZoomableImage
-                  alt=""
-                  fallback={null}
-                  fit="cover"
                   height="24rem"
                   r="md"
-                  src={photos[0].src}
-                  zoomMargin={64}
+                  imageProps={{
+                    alt: '',
+                    fallbackIcon: null,
+                    fit: 'cover',
+                    src: photos[0].src
+                  }}
                 />
               )}
             </Box>
