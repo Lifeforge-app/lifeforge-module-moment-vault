@@ -142,7 +142,7 @@ function PhotoType({ onSuccess }: { onSuccess: () => void }) {
                 <ImageComponent
                   {...imageProps}
                   alt=""
-                  fallback={null}
+                  fallbackIcon={null}
                   fit="cover"
                   height="100%"
                   r="md"
