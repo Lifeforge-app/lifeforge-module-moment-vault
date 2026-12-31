@@ -13,7 +13,7 @@
     "typecheck": "pnpm run typecheck:client && pnpm run typecheck:server",
     "typecheck:client": "cd client && tsc",
     "typecheck:server": "cd server && tsc",
-    "build": "pnpm run build:client && pnpm run build:server",
+    "build": "pnpm run typecheck && pnpm run build:client && pnpm run build:server",
     "build:client": "cd client && vite build",
     "build:server": "cd server && vite build"
   },
