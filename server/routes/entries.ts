@@ -59,6 +59,7 @@ export const list = forge
 export const create = forge
   .mutation({
     description: 'Create a new moment vault entry',
+    lockExempt: true,
     input: {
       body: z.object({
         type: z.enum(['text', 'audio', 'photos']),
